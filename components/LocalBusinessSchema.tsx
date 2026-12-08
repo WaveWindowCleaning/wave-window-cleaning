@@ -5,12 +5,20 @@ export default function LocalBusinessSchema() {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     name: 'Wave Window Cleaning',
-    url: 'https://cleanwavewindows.com',
+    url: SITE.url,
     telephone: SITE.phoneTel,
     email: 'info@cleanwavewindows.com',
-    image: 'https://cleanwavewindows.com/logo.png',
+    image: `${SITE.url}/logo.png`,
+    logo: `${SITE.url}/logo.png`,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'St. George',
+      addressRegion: 'UT',
+      postalCode: '84790',
+      addressCountry: 'US',
+    },
     description:
-      'Premium residential and commercial window cleaning in St. George, UT. Licensed, insured, and locally owned. Serving Santa Clara, Washington, Ivins, Bloomington, Little Valley, and Green Springs. Se Habla Español.',
+      'Premium residential and commercial window cleaning in St. George, UT. Licensed, insured, and locally owned. Serving Santa Clara, Washington, Hurricane, Ivins, Bloomington, Little Valley, and Green Springs. Se Habla Español.',
     priceRange: '$$',
     knowsLanguage: ['en', 'es'],
     currenciesAccepted: 'USD',
@@ -19,6 +27,7 @@ export default function LocalBusinessSchema() {
       { '@type': 'City', name: 'St. George' },
       { '@type': 'City', name: 'Santa Clara' },
       { '@type': 'City', name: 'Washington' },
+      { '@type': 'City', name: 'Hurricane' },
       { '@type': 'City', name: 'Ivins' },
       { '@type': 'City', name: 'Bloomington' },
       { '@type': 'City', name: 'Little Valley' },
@@ -34,6 +43,7 @@ export default function LocalBusinessSchema() {
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Screen Cleaning' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Hard Water Stain Removal' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Solar Panel Cleaning' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Gutter Cleaning' } },
       ],
     },
     // aggregateRating intentionally omitted: keep out until the count is kept in sync automatically.
@@ -45,7 +55,7 @@ export default function LocalBusinessSchema() {
         closes: '18:00',
       },
     ],
-    sameAs: [SITE.yelp],
+    sameAs: [SITE.yelp, SITE.instagram],
   }
 
   return (

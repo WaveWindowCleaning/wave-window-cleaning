@@ -63,6 +63,7 @@ export default function HeroQuoteForm() {
           <option>Window + Screen Cleaning</option>
           <option>Solar Panel Cleaning</option>
           <option>Hard Water Stain Removal</option>
+          <option>Gutter Cleaning</option>
           <option>Commercial Windows</option>
           <option>Not sure yet</option>
         </select>

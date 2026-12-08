@@ -47,6 +47,12 @@ const services = [
     desc: 'El agua de Utah tiene muchos minerales y deja una capa difícil de quitar. Limpiamos a fondo los mosquiteros y quitamos las manchas que la limpieza normal no logra.',
   },
   {
+    title: 'Limpieza de canaletas',
+    img: '/photos/two-story-waterfed-pole.jpg',
+    alt: 'Casa de dos pisos en St. George con su techo y canaletas',
+    desc: 'Quitamos hojas, agujas y arenilla de roca roja de sus canaletas y bajantes para que el agua de las lluvias del monzón se aleje de su casa. Combínela con una limpieza de ventanas y cuidamos todo el exterior en una sola visita.',
+  },
+  {
     title: 'Ventanas comerciales',
     img: '/photos/commercial-studio.jpg',
     alt: 'Ventanas grandes y limpias en un local comercial',
@@ -83,7 +89,7 @@ const faqs = [
   },
   {
     q: '¿Qué áreas atienden?',
-    a: 'St. George, Santa Clara, Washington, Ivins, Bloomington Hills, Little Valley, Green Springs y Snow Canyon. ¿No está seguro? Llámenos al (435) 500-9720.',
+    a: 'St. George, Santa Clara, Washington, Hurricane, Ivins, Bloomington Hills, Little Valley, Green Springs y Snow Canyon. ¿No está seguro? Llámenos al (435) 500-9720.',
   },
 ]
 
@@ -191,11 +197,11 @@ export default function SpanishPage() {
               <span className="text-brand-navy text-xs font-bold tracking-[0.18em] uppercase">Lo que hacemos</span>
               <h2 className="mt-3 text-3xl lg:text-4xl font-black text-charcoal tracking-tight">Nuestros servicios</h2>
             </div>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {services.map((s) => (
                 <article key={s.title} className="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
                   <div className="relative aspect-[4/3]">
-                    <Image src={s.img} alt={s.alt} fill sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw" className="object-cover" />
+                    <Image src={s.img} alt={s.alt} fill sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw" className={`object-cover ${s.img.includes('two-story') ? 'object-top' : ''}`} />
                   </div>
                   <div className="p-5 flex-1 flex flex-col">
                     <h3 className="font-bold text-lg text-charcoal leading-snug">{s.title}</h3>

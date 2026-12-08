@@ -12,6 +12,7 @@ const SERVICES = [
   'Solar Panel Cleaning',
   'Screen Cleaning',
   'Hard Water Stain Removal',
+  'Gutter Cleaning',
   'Commercial Window Cleaning',
 ]
 

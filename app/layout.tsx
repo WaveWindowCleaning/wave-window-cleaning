@@ -20,32 +20,18 @@ const inter = localFont({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Wave Window Cleaning | St. George, UT Window Cleaning Experts',
+    default: 'Window, Solar & Gutter Cleaning in St. George, UT | Wave Window Cleaning',
     template: '%s | Wave Window Cleaning',
   },
   description:
-    'Premium window cleaning in St. George, Utah. Residential, commercial, screen cleaning, and hard water stain removal. Serving Bloomington, Little Valley, Santa Clara, Washington, Ivins & Green Springs. Free estimates. Se Habla Español.',
-  keywords: [
-    'St. George window cleaning',
-    'window cleaning St George Utah',
-    'residential window cleaning St George',
-    'commercial window cleaning St George',
-    'screen cleaning St George',
-    'hard water stain removal Utah',
-    'window washing St George',
-    'Santa Clara window cleaning',
-    'Washington Utah window cleaning',
-    'Ivins window cleaning',
-    'Bloomington Hills window cleaning',
-    'Little Valley window cleaning',
-  ],
+    'Streak-free window, solar panel and gutter cleaning in St. George, Washington, Hurricane, Santa Clara and Ivins. 7-Day Weather Guarantee. Free quote.',
   authors: [{ name: 'Wave Window Cleaning' }],
   creator: 'Wave Window Cleaning',
-  metadataBase: new URL('https://cleanwavewindows.com'),
+  metadataBase: new URL('https://www.cleanwavewindows.com'),
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://cleanwavewindows.com',
+    url: 'https://www.cleanwavewindows.com',
     siteName: 'Wave Window Cleaning',
     title: 'Wave Window Cleaning | St. George, UT',
     description:

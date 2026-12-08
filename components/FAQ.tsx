@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     q: 'What areas do you serve?',
-    a: "We serve the greater St. George area including Bloomington Hills, Little Valley, Green Springs, Santa Clara, Washington, Ivins, and Snow Canyon. Not sure? Call us at (435) 500-9720 — we cover more ground than most.",
+    a: "We serve the greater St. George area including Bloomington Hills, Little Valley, Green Springs, Santa Clara, Washington, Hurricane, Ivins, and Snow Canyon. Not sure? Call us at (435) 500-9720 — we cover more ground than most.",
   },
   {
     q: 'Are you licensed and insured?',

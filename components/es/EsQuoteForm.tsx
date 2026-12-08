@@ -101,6 +101,7 @@ export default function EsQuoteForm() {
           <option>Ventanas y mosquiteros</option>
           <option>Limpieza de paneles solares</option>
           <option>Remoción de manchas de agua dura</option>
+          <option>Limpieza de canaletas</option>
           <option>Ventanas comerciales</option>
           <option>No estoy seguro todavía</option>
         </select>

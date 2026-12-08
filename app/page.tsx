@@ -13,6 +13,9 @@ import CTASection from '@/components/CTASection'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
+  title: { absolute: 'Window, Solar & Gutter Cleaning in St. George, UT | Wave Window Cleaning' },
+  description:
+    'Streak-free window, solar panel and gutter cleaning in St. George, Washington, Hurricane, Santa Clara and Ivins. 7-Day Weather Guarantee. Free quote.',
   alternates: {
     canonical: '/',
     languages: { 'en-US': '/', 'es-US': '/es' },

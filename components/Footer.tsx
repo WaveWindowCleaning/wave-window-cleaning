@@ -3,16 +3,24 @@ import Image from 'next/image'
 import { Phone, Mail, MapPin, Languages } from 'lucide-react'
 
 const services = [
-  'Residential Window Cleaning',
-  'Solar Panel Cleaning',
-  'Screen Cleaning',
-  'Hard Water Stain Removal',
-  'Commercial Window Cleaning',
+  { label: 'Residential Window Cleaning', href: '/quote' },
+  { label: 'Solar Panel Cleaning', href: '/solar-panel-cleaning' },
+  { label: 'Screen Cleaning', href: '/quote' },
+  { label: 'Hard Water Stain Removal', href: '/hard-water-stain-removal' },
+  { label: 'Gutter Cleaning', href: '/quote' },
+  { label: 'Commercial Window Cleaning', href: '/quote' },
 ]
 
-const areas = [
-  'St. George', 'Santa Clara', 'Washington', 'Ivins',
-  'Bloomington Hills', 'Little Valley', 'Green Springs', 'Snow Canyon',
+const areas: { name: string; href?: string }[] = [
+  { name: 'St. George' },
+  { name: 'Santa Clara' },
+  { name: 'Washington', href: '/window-cleaning-washington-ut' },
+  { name: 'Hurricane', href: '/window-cleaning-hurricane-ut' },
+  { name: 'Ivins' },
+  { name: 'Bloomington Hills' },
+  { name: 'Little Valley' },
+  { name: 'Green Springs' },
+  { name: 'Snow Canyon' },
 ]
 
 export default function Footer() {
@@ -45,9 +53,9 @@ export default function Footer() {
             <h4 className="text-white font-bold text-sm mb-4 tracking-wide">Services</h4>
             <ul className="space-y-2.5 text-sm">
               {services.map((s) => (
-                <li key={s}>
-                  <Link href="/quote" className="hover:text-white transition-colors">
-                    {s}
+                <li key={s.label}>
+                  <Link href={s.href} className="hover:text-white transition-colors">
+                    {s.label}
                   </Link>
                 </li>
               ))}
@@ -59,9 +67,15 @@ export default function Footer() {
             <h4 className="text-white font-bold text-sm mb-4 tracking-wide">Service Areas</h4>
             <ul className="space-y-2 text-sm">
               {areas.map((a) => (
-                <li key={a} className="flex items-center gap-1.5">
+                <li key={a.name} className="flex items-center gap-1.5">
                   <MapPin size={11} className="shrink-0 text-white/60" />
-                  {a}
+                  {a.href ? (
+                    <Link href={a.href} className="hover:text-white transition-colors">
+                      {a.name}
+                    </Link>
+                  ) : (
+                    a.name
+                  )}
                 </li>
               ))}
             </ul>
@@ -91,7 +105,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2.5">
                 <MapPin size={14} className="shrink-0 mt-0.5" />
-                St. George, Utah 84770
+                St. George, Utah 84790
               </li>
             </ul>
 
@@ -116,7 +130,7 @@ export default function Footer() {
             </p>
           </div>
           <p className="text-center">
-            Serving St. George · Santa Clara · Washington · Ivins · Bloomington · Little Valley · Green Springs
+            Serving St. George · Santa Clara · Washington · Hurricane · Ivins · Bloomington · Little Valley · Green Springs
           </p>
         </div>
       </div>
